@@ -1,5 +1,7 @@
 # GrowingUpVideo MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-growingupvideo-growingupvideo-mcp-45538adb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-growingupvideo-growingupvideo-mcp-45538adb)
+
 Remote MCP server for [GrowingUpVideo](https://growingupvideo.com), which turns photos of a person, couple, or pet across the years into an AI growing-up morph video.
 
 It lets an AI assistant explain the product, give photo tips, and hand the user a link to make their video. The user uploads photos, crops, orders, and pays on the website. The server creates no job, stores nothing, and needs no auth.
